@@ -1,0 +1,159 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="NZ vs IND" tvg-logo="https://img.sofascore.com/api/v1/team/187755/image" group-title="Cricket" tvg-id="cfy_3061",🔴 LIVE | NZ vs IND [🔒 DASH: WILLOW FHD]
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xvlzg8gwhv/out/v1/20075dc33ebb454f9faf918a67a4d7f4/cenc.mpd
+
+#EXTINF:-1 tvg-name="WBBL vs WBBL" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11163/image" group-title="Cricket" tvg-id="cfy_2569",🔴 LIVE | WBBL vs WBBL [🔒 DASH: WILLOW FHD]
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nb14sjgwkq/out/v1/b20e9c4b2b3f4f13a89fdb1df6f1a87a/cenc.mpd
+
+#EXTINF:-1 tvg-name="AUS vs ENG" tvg-logo="https://img.sofascore.com/api/v1/team/187746/image" group-title="Cricket" tvg-id="cfy_2889",29 Nov 2026, 02:15 PM | AUS vs ENG [🔒 DASH: WILLOW FHD]
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/u2edccnzno/out/v1/cd3ccce21dcf49b386b83b4ec4d4be78/cenc.mpd
+
+#EXTINF:-1 tvg-name="MotoGP vs MotoGP" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHudrhyphenhyphenOGNuEpCmd8k8vfTaJ7hTqEb6GemloDedieYFrvM5MJz639vioDvQnlHGBhvxsNBHSLg2ICSGot7LWGA2PDZqoc3W_A3Yu002I5JGUeQgTCG_UFhDRPSJr2E1blnBokZvTYkB6B2nJVeeUy6s28sW-XHRZzCW_J6SOGpaoXx0LB-CH-9iTf1ebc/s1600/1000009837.jpg" group-title="Motorsport" tvg-id="cfy_192",29 Nov 2026, 04:00 PM | MotoGP vs MotoGP [🔒 DASH: FANCODE FHD]
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+
+#EXTINF:-1 tvg-name="ILT T20 vs ILT T20" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10" group-title="Cricket" tvg-id="cfy_3174",29 Nov 2026, 04:00 PM | ILT T20 vs ILT T20 [🔒 DASH: WILLOW FHD]
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/saegpmsaey/out/v1/4efa6a026d044bc7b8731477db044d85/cenc.mpd
+
+#EXTINF:-1 tvg-name="ADO vs Utrecht" tvg-logo="https://img.sofascore.com/api/v1/team/2966/image" group-title="Football" tvg-id="cfy_3552",29 Nov 2026, 05:15 PM | ADO vs Utrecht [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="ISL vs ISL" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image" group-title="Football" tvg-id="cfy_3456",29 Nov 2026, 05:30 PM | ISL vs ISL [HLS: SonyLiv (ENG)]
+https://live.talkoraai.com/match/hls?t=4vjaxELQIbnYSI1ePcNC_VFm3lbOYUci3kysg8aocd1HunrbdGUGv2CVnKfIKZxZ0O9Y5_25hKf7DmLsfdvYNVW37CX7fGbhYyYf7mZ0sk8ZOjVvzcE4C2U8ZqjiM06K6RXl3CrSP-rampNNqeDBIrlM1LejRDqHvAmQ-D4AZINWYypKVUswHEhlYTlP82cDt2zmB_p4HXcSA9fF_9beEDsfgZQ3i6DxYadCPAkWPdqEv4sVUuQ0tWdf6XWVBzu-iV0UfzAaVnAmnx_iC96rV49JwzWyRBPaJL-EtOjT3VrXC1KNuF_nUpJjVuOQ726ZgwDwksZI_0ucE1F8R-6C-X45zn3eVntXMGJvBvzxPmsQDw
+
+#EXTINF:-1 tvg-name="Udinese vs Fiorentina" tvg-logo="https://img.sofascore.com/api/v1/team/2695/image" group-title="Football" tvg-id="cfy_3538",29 Nov 2026, 05:30 PM | Udinese vs Fiorentina [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Swansea vs Cardiff" tvg-logo="https://img.sofascore.com/api/v1/team/74/image" group-title="Football" tvg-id="cfy_3500",29 Nov 2026, 06:00 PM | Swansea vs Cardiff [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Everton vs Liverpool" tvg-logo="https://img.sofascore.com/api/v1/team/48/image" group-title="Football" tvg-id="cfy_3516",29 Nov 2026, 06:00 PM | Everton vs Liverpool [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Braunschweig vs Wolfsburg" tvg-logo="https://img.sofascore.com/api/v1/team/2557/image" group-title="Football" tvg-id="cfy_3574",29 Nov 2026, 06:30 PM | Braunschweig vs Wolfsburg [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Fürth vs Bielefeld" tvg-logo="https://img.sofascore.com/api/v1/team/2551/image" group-title="Football" tvg-id="cfy_3578",29 Nov 2026, 06:30 PM | Fürth vs Bielefeld [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Valencia vs Osasuna" tvg-logo="https://img.sofascore.com/api/v1/team/2828/image" group-title="Football" tvg-id="cfy_3527",29 Nov 2026, 07:00 PM | Valencia vs Osasuna [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Granada vs Ceuta" tvg-logo="https://img.sofascore.com/api/v1/team/33779/image" group-title="Football" tvg-id="cfy_3530",29 Nov 2026, 07:00 PM | Granada vs Ceuta [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Fortuna vs Heerenveen" tvg-logo="https://img.sofascore.com/api/v1/team/2957/image" group-title="Football" tvg-id="cfy_3549",29 Nov 2026, 07:30 PM | Fortuna vs Heerenveen [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Feyenoord vs Ajax" tvg-logo="https://img.sofascore.com/api/v1/team/2959/image" group-title="Football" tvg-id="cfy_3554",29 Nov 2026, 07:30 PM | Feyenoord vs Ajax [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Auxerre vs Marseille" tvg-logo="https://img.sofascore.com/api/v1/team/1646/image" group-title="Football" tvg-id="cfy_3569",29 Nov 2026, 08:00 PM | Auxerre vs Marseille [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Sassuolo vs Napoli" tvg-logo="https://img.sofascore.com/api/v1/team/2793/image" group-title="Football" tvg-id="cfy_3570",29 Nov 2026, 08:00 PM | Sassuolo vs Napoli [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Crystal Palace vs Hull" tvg-logo="https://img.sofascore.com/api/v1/team/7/image" group-title="Football" tvg-id="cfy_3547",29 Nov 2026, 08:05 PM | Crystal Palace vs Hull [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Brighton vs Newcastle" tvg-logo="https://img.sofascore.com/api/v1/team/30/image" group-title="Football" tvg-id="cfy_3551",29 Nov 2026, 08:05 PM | Brighton vs Newcastle [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Fulham vs Bournemouth" tvg-logo="https://img.sofascore.com/api/v1/team/43/image" group-title="Football" tvg-id="cfy_3559",29 Nov 2026, 08:05 PM | Fulham vs Bournemouth [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Sunderland vs Tottenham" tvg-logo="https://img.sofascore.com/api/v1/team/41/image" group-title="Football" tvg-id="cfy_3572",29 Nov 2026, 08:05 PM | Sunderland vs Tottenham [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Freiburg vs Leipzig" tvg-logo="https://img.sofascore.com/api/v1/team/2538/image" group-title="Football" tvg-id="cfy_3562",29 Nov 2026, 08:30 PM | Freiburg vs Leipzig [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Deportivo vs Barcelona" tvg-logo="https://img.sofascore.com/api/v1/team/2832/image" group-title="Football" tvg-id="cfy_3542",29 Nov 2026, 09:15 PM | Deportivo vs Barcelona [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Mallorca vs Castellón" tvg-logo="https://img.sofascore.com/api/v1/team/2826/image" group-title="Football" tvg-id="cfy_3557",29 Nov 2026, 09:15 PM | Mallorca vs Castellón [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="PEC Zwolle vs AZ" tvg-logo="https://img.sofascore.com/api/v1/team/2971/image" group-title="Football" tvg-id="cfy_3545",29 Nov 2026, 09:45 PM | PEC Zwolle vs AZ [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Formula 1 vs Formula 1" tvg-logo="https://scdnmain.net/assets/tournament/40-c.png" group-title="Motorsport" tvg-id="cfy_366",29 Nov 2026, 10:00 PM | Formula 1 vs Formula 1 [🔒 DASH: SporTV BR FHD]
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd
+
+#EXTINF:-1 tvg-name="Fenerbahçe vs Erzurumspor" tvg-logo="https://img.sofascore.com/api/v1/team/3052/image" group-title="Football" tvg-id="cfy_3568",29 Nov 2026, 10:00 PM | Fenerbahçe vs Erzurumspor [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Toulouse vs Rennes" tvg-logo="https://img.sofascore.com/api/v1/team/1681/image" group-title="Football" tvg-id="cfy_3573",29 Nov 2026, 10:15 PM | Toulouse vs Rennes [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Arsenal vs Man City" tvg-logo="https://img.sofascore.com/api/v1/team/42/image" group-title="Football" tvg-id="cfy_3555",29 Nov 2026, 10:30 PM | Arsenal vs Man City [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Hoffenheim vs Augsburg" tvg-logo="https://img.sofascore.com/api/v1/team/2569/image" group-title="Football" tvg-id="cfy_3563",29 Nov 2026, 10:30 PM | Hoffenheim vs Augsburg [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Roma vs Monza" tvg-logo="https://img.sofascore.com/api/v1/team/2702/image" group-title="Football" tvg-id="cfy_3550",29 Nov 2026, 11:00 PM | Roma vs Monza [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Celta vs Villarreal" tvg-logo="https://img.sofascore.com/api/v1/team/2821/image" group-title="Football" tvg-id="cfy_3539",29 Nov 2026, 11:30 PM | Celta vs Villarreal [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Cádiz vs Córdoba" tvg-logo="https://img.sofascore.com/api/v1/team/4488/image" group-title="Football" tvg-id="cfy_3558",29 Nov 2026, 11:30 PM | Cádiz vs Córdoba [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Dortmund vs Leverkusen" tvg-logo="https://img.sofascore.com/api/v1/team/2673/image" group-title="Football" tvg-id="cfy_3560",30 Nov 2026, 12:30 AM | Dortmund vs Leverkusen [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Coritiba vs Flamengo" tvg-logo="https://img.sofascore.com/api/v1/team/1982/image" group-title="Football" tvg-id="cfy_3540",30 Nov 2026, 01:00 AM | Coritiba vs Flamengo [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="NEC vs Twente" tvg-logo="https://img.sofascore.com/api/v1/team/2962/image" group-title="Football" tvg-id="cfy_3564",30 Nov 2026, 01:00 AM | NEC vs Twente [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Vitória vs Santos" tvg-logo="https://img.sofascore.com/api/v1/team/1962/image" group-title="Football" tvg-id="cfy_3575",30 Nov 2026, 01:00 AM | Vitória vs Santos [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Como vs Juventus" tvg-logo="https://img.sofascore.com/api/v1/team/2704/image" group-title="Football" tvg-id="cfy_3553",30 Nov 2026, 01:45 AM | Como vs Juventus [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Lyon vs Monaco" tvg-logo="https://img.sofascore.com/api/v1/team/1649/image" group-title="Football" tvg-id="cfy_3571",30 Nov 2026, 01:45 AM | Lyon vs Monaco [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Real Sociedad vs Sevilla" tvg-logo="https://img.sofascore.com/api/v1/team/2824/image" group-title="Football" tvg-id="cfy_3543",30 Nov 2026, 02:00 AM | Real Sociedad vs Sevilla [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Almería vs Sporting" tvg-logo="https://img.sofascore.com/api/v1/team/2858/image" group-title="Football" tvg-id="cfy_3567",30 Nov 2026, 02:00 AM | Almería vs Sporting [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Porto vs Sporting" tvg-logo="https://img.sofascore.com/api/v1/team/3002/image" group-title="Football" tvg-id="cfy_3541",30 Nov 2026, 02:30 AM | Porto vs Sporting [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Internacional vs RB Bragantino" tvg-logo="https://img.sofascore.com/api/v1/team/1966/image" group-title="Football" tvg-id="cfy_3556",30 Nov 2026, 03:30 AM | Internacional vs RB Bragantino [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Mirassol vs Athletico" tvg-logo="https://img.sofascore.com/api/v1/team/21982/image" group-title="Football" tvg-id="cfy_3576",30 Nov 2026, 03:30 AM | Mirassol vs Athletico [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="Atlético-MG vs Vasco" tvg-logo="https://img.sofascore.com/api/v1/team/1977/image" group-title="Football" tvg-id="cfy_3546",30 Nov 2026, 04:30 AM | Atlético-MG vs Vasco [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
+
+#EXTINF:-1 tvg-name="WWE Monday Night RAW vs WWE Monday Night RAW" tvg-logo="https://iili.io/C3vwB0Q.png" group-title="Boxing" tvg-id="cfy_2203",01 Dec 2026, 06:00 AM | WWE Monday Night RAW vs WWE Monday Night RAW [HLS: CricFy HD ]
+https://live.talkoraai.com/match/hls?t=xkccMTFA3g1LAIJ0eXsj4ISJnNnWfkAAhbmRn08L_Kn0UM9zjXOBlh6FfLwwdT03Ddh_aRpzIsA7nBhPMHDMyAu3bn2oSQi1HAMdH3qOpLuyQKmHbrkv-WylxipHg2kCPmSkoPD-iCrzsstACV53TH-VaVVF4bYEllFM0bfN-2Mu3HfzMgpmtUl1PVtJba4IWRpJAcFi2UwOUF3VfIHqD5N86cOsEcC-VcpWSgsgz--L07mcOcksHdEZuB0o
+
+#EXTINF:-1 tvg-name="SA vs BAN" tvg-logo="https://img.sofascore.com/api/v1/team/187747/image" group-title="Cricket" tvg-id="cfy_2931",01 Dec 2026, 05:30 PM | SA vs BAN [🔒 DASH: WILLOW FHD]
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/23pcq587cm/out/v1/ee8c4d2ac4094688a867f0d1a76aef2b/cenc.mpd
+
+#EXTINF:-1 tvg-name="NXT vs NXT" tvg-logo="https://www.wwe.com/f/styles/wwe_show_logo_sm/public/all/2024/10/NXTonCW--0f06792893241464479338f55596a5bf.png" group-title="Boxing" tvg-id="cfy_2237",02 Dec 2026, 06:00 AM | NXT vs NXT [HLS: Cricfy HD ]
+https://live.talkoraai.com/match/hls?t=wHc1SnsME72Af1LOQyDG0jxKcFpHrvm4irRAT1P7f_B5MSUHaVFqYkx0vWVb2G5kyuQXCCS3ByJryw-OHZOqAxR2527CGoAOGpgY4-B4JRYlxdhFl2J_vEUbKB2a-hfUJ-ShMsbnXxenKzT5KLyzrXuazLm2_gZ1O4XMPN92EAw0UDpYoIqqP7bk9jcxmVSGBef3MDDLOYuUyKOnCt8S2FeySc4
+
+#EXTINF:-1 tvg-name="AEW vs AEW" tvg-logo="https://static.wixstatic.com/media/815952_5964d86934774f97a1a12b104c8b0a7a~mv2.png/v1/fill/w_146,h_54,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/aewlogo24b.png" group-title="Boxing" tvg-id="cfy_2265",03 Dec 2026, 07:00 AM | AEW vs AEW [HLS: HD Server]
+https://live.talkoraai.com/match/hls?t=OkbaBQyOpRxi-LSi1TkFqYUrQ5bPak_Ttm_WCLyRgFykA7IfnQ__uJr5jNRe8aqKTJPTXcRQ_wY6_bwEJ6VMTOdKQMViSGcJxYmAIQTvmRoQIzLczR1TmUwm2HZnE-yY3-jKy1pay-ylsh59ZEU4dSufw5J3tmFeVsxWwd35sIDqpBWDr0WUicUxnyxalBsZP-F6HM2KM6X6U4cEy2hhep1hIblRctJsKgjvR0cc3sHC6ZPz9KCXpxGmbuwmUsnZ25dR
+
+#EXTINF:-1 tvg-name="Friday Night SmackDown vs Friday Night SmackDown" tvg-logo="https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png" group-title="Boxing" tvg-id="cfy_792",04 Dec 2026, 06:00 AM | Friday Night SmackDown vs Friday Night SmackDown [HLS: WWE LIVE FHD]
+https://live.talkoraai.com/match/hls?t=jj1aWQROQx3y4ki9IxfjS1QoDhdlYKlOa1zHy01eTsNxAQa1QZSUnXI6swq7P9fT4MTDqGAuqx_R248_RPDiSy3LO0qpVUNQ4o0p0qJwRVp1SiCzZSEo949tuP2LRbaJwth5-rnBE4jqfBsf5eVoa1t-QUDl6GR7o9kkkScZwBpkDKDDj6KBed8STtqvl4sTCBmHC3gWS4Ub86ep4572PFavfe0gGQ
+
+#EXTINF:-1 tvg-name="Friday Fights vs Friday Fights" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSP3iuChpgOooT8zMmBOZkNpebgboUlRMj0E7BVvBD8FoSww_c1MM8nCMqEdgDlagzUNxmYLparSgZlqmqljJFL-ilGr3BhKEDYmGpOTfidWTGPMTpBgmgAg-u3Hj-fb8Bko5m_xYYkkDdMAo2OYz_277X2v04nHlENGwrtDYiZh9QCNnplVEljBa1t64/s1600/1000026292.png" group-title="Boxing" tvg-id="cfy_364",04 Dec 2026, 06:30 PM | Friday Fights vs Friday Fights [🔒 DASH: One Fight - AQ]
+https://live-pv-ta.amazon.fastly-edge.com/syd-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd
+
+#EXTINF:-1 tvg-name="I. Adesanya vs S. Magomedov" tvg-logo="https://img.sofascore.com/api/v1/team/470041/image" group-title="Mixed Martial Arts" tvg-id="cfy_3283",05 Dec 2026, 10:00 PM | I. Adesanya vs S. Magomedov [HLS: Link 1]
+https://live.talkoraai.com/match/hls?t=CtYw4p500gWdDIir6qw1GoxlUBperAopkg8Cos_aPeyziielRYntHEyAu8j7SPkP3Kx1EwePYpoCiG6sDSSkRFvRRd6N-FM18-YysZ86MgTDupR9C__tybb830_PR8MuXfQ07oUpLtoOWWwWRIQPLauNe1HpIfEyyQffQUyDO5QySPkPhgGfM34GURS7lL0
