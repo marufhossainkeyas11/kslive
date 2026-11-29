@@ -33,5 +33,10 @@
     "name": "Axsports (Reliable)",
     "url": "https://raw.githubusercontent.com/srhady/axsports/refs/heads/main/playlist.m3u",
     "image": "https://raw.githubusercontent.com/marufhossainkeyas11/kslive/refs/heads/main/image/axsports.jpg"
+  },
+    {
+    "name": "test",
+    "url": "https://raw.githubusercontent.com/marufhossainkeyas11/kslive/refs/heads/main/m3u/playlist.m3u",
+    "image": ""
   }
 ]
